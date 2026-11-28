@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+*.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office / Power BI temp and backup files
+~$*
+*.tmp
+*.pbix.bak
+*.pbix.backup
+*.pbit.bak
+.pbi/
+*.xlsx.bak
+
+# Large or ad-hoc generated outputs (the small default run outputs in data/ and output/ are kept as samples)
+output/*_seed*/
+output/archive/
+*.parquet
+*.zip
